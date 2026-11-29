@@ -4,7 +4,7 @@ Static GitHub Pages site for the mods installed on CampD’s SPT server. It list
 
 Forge listing text is not used. Edit the JSON in `data/` (by hand or with the [Mod Pack Editor](#mod-pack-editor)) instead.
 
-Local agent notes and handoffs live in `agent/` (gitignored). This repo is the **permanent source** for the pack. CampD-Website only mirrors public files to `https://campdegen.com/spt-pack/`. Do not delete this repo. Website README: [CampDegen/CampD-Website](https://github.com/CampDegen/CampD-Website).
+Instructions for AI agents are in [AGENTS.md](AGENTS.md). This repo is the **permanent source** for the pack. CampD-Website only mirrors public files to `https://campdegen.com/spt-pack/`. Do not delete this repo. Website README: [CampDegen/CampD-Website](https://github.com/CampDegen/CampD-Website).
 
 ## Pages
 
