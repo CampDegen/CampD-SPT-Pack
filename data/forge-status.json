@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T15:11:04.287Z",
+  "checkedAt": "2026-11-30T18:31:13.769Z",
   "missing": [
     2886,
     2910
@@ -249,8 +249,8 @@
     "1525": {
       "name": "Temporary Fixes",
       "slug": "temporary-fixes",
-      "latestVersion": "4.0.1",
-      "sptConstraint": ">=4.0.0 <=4.0.13",
+      "latestVersion": "4.1.0",
+      "sptConstraint": "~4.1",
       "detailUrl": "https://sp-mod.com/mod/1525/temporary-fixes",
       "thumbnail": "https://files.sp-mod.com/mods/2091.png"
     },
