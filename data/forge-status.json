@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T12:04:15.326Z",
+  "checkedAt": "2026-12-19T11:34:08.887Z",
   "missing": [
     2886,
     2910
@@ -305,8 +305,8 @@
     "1594": {
       "name": "APBS - Acid's Progressive Bot System",
       "slug": "apbs-acids-progressive-bot-system",
-      "latestVersion": "2.4.1",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "2.5.0",
+      "sptConstraint": "~4.1.7",
       "detailUrl": "https://sp-mod.com/mod/1594/apbs-acids-progressive-bot-system",
       "thumbnail": "https://files.sp-mod.com/mods/2180.png"
     },
@@ -737,8 +737,8 @@
     "2635": {
       "name": "Smooth Talker",
       "slug": "smooth-talker",
-      "latestVersion": "1.3.0",
-      "sptConstraint": "~4.1",
+      "latestVersion": "1.4.1",
+      "sptConstraint": "~4.1.7",
       "detailUrl": "https://sp-mod.com/mod/2635/smooth-talker",
       "thumbnail": "https://files.sp-mod.com/mods/BPxt0E5QOT9PzGEGfttsrNWbwXq37M4fHKwsfhd0.png"
     },
