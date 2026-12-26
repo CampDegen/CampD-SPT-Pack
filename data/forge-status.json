@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T13:09:13.539Z",
+  "checkedAt": "2026-12-26T12:32:26.877Z",
   "missing": [
     2886,
     2910
@@ -49,8 +49,8 @@
     "820": {
       "name": "Door Randomizer",
       "slug": "door-randomizer",
-      "latestVersion": "1.8.0",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "1.9.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/820/door-randomizer",
       "thumbnail": "https://files.sp-mod.com/mods/1107.png"
     },
@@ -81,8 +81,8 @@
     "865": {
       "name": "Gilded Key Storage",
       "slug": "gilded-key-storage",
-      "latestVersion": "2.1.1",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "2.2.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/865/gilded-key-storage",
       "thumbnail": "https://files.sp-mod.com/mods/1166.png"
     },
@@ -105,16 +105,16 @@
     "933": {
       "name": "Use Loose Loot",
       "slug": "use-loose-loot",
-      "latestVersion": "1.6.0",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "1.7.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/933/use-loose-loot",
       "thumbnail": "https://files.sp-mod.com/mods/1264.png"
     },
     "934": {
       "name": "Search Open Containers",
       "slug": "search-open-containers",
-      "latestVersion": "1.5.0",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "1.6.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/934/search-open-containers",
       "thumbnail": "https://files.sp-mod.com/mods/1265.png"
     },
@@ -154,7 +154,7 @@
       "name": "Healing Autocancel",
       "slug": "healing-autocancel",
       "latestVersion": "1.6.0",
-      "sptConstraint": "4.1.6",
+      "sptConstraint": "5.0",
       "detailUrl": "https://sp-mod.com/mod/1274/healing-autocancel",
       "thumbnail": "https://files.sp-mod.com/mods/1779.webp"
     },
@@ -177,8 +177,8 @@
     "1341": {
       "name": "Quick Move To Containers",
       "slug": "quick-move-to-containers",
-      "latestVersion": "1.5.0",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "1.6.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/1341/quick-move-to-containers",
       "thumbnail": "https://files.sp-mod.com/mods/1859.png"
     },
@@ -385,8 +385,8 @@
     "1925": {
       "name": "NerfBotGrenades",
       "slug": "nerfbotgrenades",
-      "latestVersion": "1.3.1",
-      "sptConstraint": "~4.1.3",
+      "latestVersion": "1.4.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/1925/nerfbotgrenades",
       "thumbnail": "https://files.sp-mod.com/mods/2596.png"
     },
@@ -553,8 +553,8 @@
     "2344": {
       "name": "Dynamic Item Weights",
       "slug": "dynamic-item-weights",
-      "latestVersion": "1.2.1",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "1.3.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/2344/dynamic-item-weights",
       "thumbnail": "https://files.sp-mod.com/mods/PLjwUyUmevBYgQMwXLisG0tVuMgjDLR2xXjkoYTN.png"
     },
@@ -649,8 +649,8 @@
     "2521": {
       "name": "Amands' Sense - Updated",
       "slug": "amands-sense-updated",
-      "latestVersion": "3.1.0",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "3.2.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/2521/amands-sense-updated",
       "thumbnail": "https://files.sp-mod.com/mods/9Wf52P2s2vmf2WRrkSl5ziP1b84VounUoLLX4nsg.png"
     },
@@ -705,10 +705,10 @@
     "2553": {
       "name": "Chamber Ammo Info",
       "slug": "chamber-ammo-info",
-      "latestVersion": "1.1.0",
-      "sptConstraint": "~4.1.0",
+      "latestVersion": "1.2.0",
+      "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/2553/chamber-ammo-info",
-      "thumbnail": "https://files.sp-mod.com/mods/UTDSBj4MSUFfmo6wu48pYYDAseUoQReogxAv8qIx.png"
+      "thumbnail": "https://files.sp-mod.com/mods/qjLfSjWQaTGhi7wZ2YjTt8JhNFQXgdwxx3gcZMco.png"
     },
     "2584": {
       "name": "Mortar Strikes",
