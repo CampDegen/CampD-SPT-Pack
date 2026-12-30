@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T14:38:19.948Z",
+  "checkedAt": "2026-12-30T13:44:40.899Z",
   "missing": [
     2886,
     2910,
@@ -186,7 +186,7 @@
     "1342": {
       "name": "UI Fixes",
       "slug": "ui-fixes",
-      "latestVersion": "7.0.1",
+      "latestVersion": "7.0.2",
       "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/1342/ui-fixes",
       "thumbnail": "https://files.sp-mod.com/mods/1860.png"
