@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T13:57:28.896Z",
+  "checkedAt": "2027-01-01T14:35:59.342Z",
   "missing": [
     2886,
     2910,
@@ -186,7 +186,7 @@
     "1342": {
       "name": "UI Fixes",
       "slug": "ui-fixes",
-      "latestVersion": "7.0.2",
+      "latestVersion": "7.0.4",
       "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/1342/ui-fixes",
       "thumbnail": "https://files.sp-mod.com/mods/1860.png"
@@ -602,7 +602,7 @@
     "2480": {
       "name": "BarterItemsStacks",
       "slug": "barteritemsstacks",
-      "latestVersion": "1.5.1",
+      "latestVersion": "1.5.2",
       "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/2480/barteritemsstacks",
       "thumbnail": "https://files.sp-mod.com/mods/TnF3r4yN7ZOq6jYyUVv6NuzLvXTVKXqP9ctvMsVj.jpg"
