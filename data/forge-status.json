@@ -1,11 +1,19 @@
 {
-  "checkedAt": "2027-01-01T14:35:59.342Z",
+  "checkedAt": "2027-01-02T13:07:18.280Z",
   "missing": [
+    2357,
     2886,
     2910,
+    1657,
+    2405,
+    1298,
+    1884,
+    1925,
     2615
   ],
-  "missingAddons": [],
+  "missingAddons": [
+    4
+  ],
   "mods": {
     "236": {
       "name": "Server Value Modifier [SVM]",
@@ -167,14 +175,6 @@
       "detailUrl": "https://sp-mod.com/mod/1277/wtt-head-and-voice-selector",
       "thumbnail": "https://files.sp-mod.com/mods/1788.png"
     },
-    "1298": {
-      "name": "HandsAreNotBusy",
-      "slug": "handsarenotbusy",
-      "latestVersion": "2.0.0",
-      "sptConstraint": "~5.0.0",
-      "detailUrl": "https://sp-mod.com/mod/1298/handsarenotbusy",
-      "thumbnail": "https://files.sp-mod.com/mods/1810.png"
-    },
     "1341": {
       "name": "Quick Move To Containers",
       "slug": "quick-move-to-containers",
@@ -226,7 +226,7 @@
     "1431": {
       "name": "Dynamic Maps",
       "slug": "dynamic-maps",
-      "latestVersion": "1.4.1",
+      "latestVersion": "1.4.2",
       "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/1431/dynamic-maps",
       "thumbnail": "https://files.sp-mod.com/mods/1981.png"
@@ -327,14 +327,6 @@
       "detailUrl": "https://sp-mod.com/mod/1619/lots-of-loot-redux",
       "thumbnail": "https://files.sp-mod.com/mods/2212.jpg"
     },
-    "1657": {
-      "name": "MergeConsumables",
-      "slug": "mergeconsumables",
-      "latestVersion": "2.0.0",
-      "sptConstraint": "~5.0.0",
-      "detailUrl": "https://sp-mod.com/mod/1657/mergeconsumables",
-      "thumbnail": "https://files.sp-mod.com/mods/2262.png"
-    },
     "1688": {
       "name": "More Energy Drinks",
       "slug": "more-energy-drinks",
@@ -374,22 +366,6 @@
       "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/1873/bot-callsigns-reloaded",
       "thumbnail": "https://files.sp-mod.com/mods/lTy8KzPVQRY88L8eK0gGJ8MbGpFhj35jVELAWKYa.png"
-    },
-    "1884": {
-      "name": "Continuous Healing",
-      "slug": "continuous-healing",
-      "latestVersion": "2.0.0",
-      "sptConstraint": "~5.0.0",
-      "detailUrl": "https://sp-mod.com/mod/1884/continuous-healing",
-      "thumbnail": "https://files.sp-mod.com/mods/2546.png"
-    },
-    "1925": {
-      "name": "NerfBotGrenades",
-      "slug": "nerfbotgrenades",
-      "latestVersion": "1.4.0",
-      "sptConstraint": "~5.0.0",
-      "detailUrl": "https://sp-mod.com/mod/1925/nerfbotgrenades",
-      "thumbnail": "https://files.sp-mod.com/mods/2596.png"
     },
     "1937": {
       "name": "Dev Balaclava Fix",
@@ -514,8 +490,8 @@
     "2299": {
       "name": "Show Me The Money (Item Pricing)",
       "slug": "show-me-the-money-item-pricing",
-      "latestVersion": "2.7.0",
-      "sptConstraint": "~4.0.11",
+      "latestVersion": "1.9.0",
+      "sptConstraint": "~3.11.0",
       "detailUrl": "https://sp-mod.com/mod/2299/show-me-the-money-item-pricing",
       "thumbnail": "https://files.sp-mod.com/mods/yPa3Rvkdi3qKUN2pWd0JqVkHyAwz4DbCLV4YLMAV.png"
     },
@@ -559,14 +535,6 @@
       "detailUrl": "https://sp-mod.com/mod/2344/dynamic-item-weights",
       "thumbnail": "https://files.sp-mod.com/mods/PLjwUyUmevBYgQMwXLisG0tVuMgjDLR2xXjkoYTN.png"
     },
-    "2357": {
-      "name": "Project Fika - Server",
-      "slug": "project-fika-server",
-      "latestVersion": "3.0.0",
-      "sptConstraint": "~5.0.0",
-      "detailUrl": "https://sp-mod.com/mod/2357/project-fika-server",
-      "thumbnail": "https://files.sp-mod.com/mods/TyZYkymyyncPYhtym6yzksKglj9ppqaby4VkxGn0.png"
-    },
     "2371": {
       "name": "FIR Fence Purchases",
       "slug": "fir-fence-purchases",
@@ -574,14 +542,6 @@
       "sptConstraint": "~5.0.0",
       "detailUrl": "https://sp-mod.com/mod/2371/fir-fence-purchases",
       "thumbnail": "https://files.sp-mod.com/mods/TDO94P3WaJ2xSw8QudPZPYINLY1rkUQShE8LAIjk.png"
-    },
-    "2405": {
-      "name": "LetMeRightClick",
-      "slug": "letmerightclick",
-      "latestVersion": "2.0.0",
-      "sptConstraint": "~5.0.0",
-      "detailUrl": "https://sp-mod.com/mod/2405/letmerightclick",
-      "thumbnail": "https://files.sp-mod.com/mods/6zLllXtIZ2qbTCJtba4FWy0amAstYp8nHwtXD5Fz.png"
     },
     "2415": {
       "name": "Canted Aiming",
@@ -921,14 +881,6 @@
     }
   },
   "addons": {
-    "4": {
-      "name": "MergeConsumables - Fika sync",
-      "slug": "mergeconsumables-fika-sync",
-      "latestVersion": "2.0.0",
-      "sptConstraint": null,
-      "detailUrl": "https://sp-mod.com/addon/4/mergeconsumables-fika-sync",
-      "thumbnail": "https://files.sp-mod.com/addons/rF7q9kqgQeSlG8Xf5a0jSsQ6pRPMqtOnxDvEbtnY.png"
-    },
     "56": {
       "name": "Battle Ambience (Fika Sync)",
       "slug": "battle-ambience-fika-sync",
